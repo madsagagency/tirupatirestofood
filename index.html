@@ -1,0 +1,2205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tirupati महादेव Restorant - 24/7 Food Booking | 10% OFF Instant</title>
+  <meta name="description" content="Tirupati महादेव Restorant - Indulge in divine tastes 24/7. Order fresh, fast, safe, and secure food instantly via WhatsApp and get 10% OFF today!"/>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    :root {
+      --bg-dark: #0C0C12;
+      --bg-dark-light: #161622;
+      --saffron: #FF6B00;
+      --saffron-dark: #D45900;
+      --gold: #E5A93C;
+      --gold-dark: #C99028;
+      --white: #ffffff;
+      --light-cream: #FAF8F5;
+      --text-dark: #1E1E24;
+      --text-muted: #6B6B7A;
+      --wa-green: #25D366;
+      --wa-green-dark: #128C7E;
+      --font-outfit: 'Outfit', sans-serif;
+      --font-inter: 'Inter', sans-serif;
+      --shadow-premium: 0 20px 40px rgba(0, 0, 0, 0.08);
+      --transition-smooth: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    html {
+      scroll-behavior: smooth;
+    }
+    
+    body {
+      font-family: var(--font-outfit);
+      background: var(--light-cream);
+      color: var(--text-dark);
+      overflow-x: hidden;
+      line-height: 1.5;
+    }
+    
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: var(--bg-dark);
+    }
+    ::-webkit-scrollbar-thumb {
+      background: var(--saffron);
+      border-radius: 10px;
+    }
+    
+    /* Top Announcement Bar */
+    .ann-bar {
+      background: linear-gradient(90deg, var(--saffron), #E53E3E, var(--saffron));
+      background-size: 200%;
+      animation: annAnimation 4s linear infinite;
+      color: var(--white);
+      text-align: center;
+      padding: 10px 20px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      position: relative;
+      z-index: 200;
+      letter-spacing: 0.5px;
+    }
+    .ann-bar b {
+      color: var(--gold);
+      font-weight: 800;
+    }
+    @keyframes annAnimation {
+      0% { background-position: 0%; }
+      100% { background-position: 200%; }
+    }
+    
+    /* Navigation Bar */
+    nav {
+      background: var(--bg-dark);
+      position: sticky;
+      top: 0;
+      z-index: 150;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 5%;
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.25);
+    }
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .nav-left .badge {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      border: 2px solid var(--saffron);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--bg-dark-light);
+      font-size: 0.62rem;
+      font-weight: 800;
+      color: var(--gold);
+      text-align: center;
+      line-height: 1.2;
+      flex-shrink: 0;
+      box-shadow: 0 0 10px rgba(255, 107, 0, 0.3);
+    }
+    .nav-left .brand-text strong {
+      display: block;
+      font-size: 1.4rem;
+      font-weight: 900;
+      letter-spacing: 0.5px;
+      background: linear-gradient(90deg, var(--white), var(--saffron));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .nav-left .brand-text span {
+      display: block;
+      font-size: 0.7rem;
+      color: var(--gold);
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-top: -2px;
+    }
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+    .nav-phone {
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: var(--transition-smooth);
+    }
+    .nav-phone:hover {
+      color: var(--saffron);
+    }
+    .nav-phone svg {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+    }
+    .btn-nav-wa {
+      background: var(--wa-green);
+      color: var(--white);
+      padding: 10px 20px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      transition: var(--transition-smooth);
+      box-shadow: 0 4px 15px rgba(37, 211, 102, 0.35);
+    }
+    .btn-nav-wa:hover {
+      background: var(--wa-green-dark);
+      transform: translateY(-2px);
+    }
+    .btn-nav-wa svg {
+      width: 18px;
+      height: 18px;
+      fill: var(--white);
+    }
+    
+    /* Responsive Hero Layouts */
+    /* Mobile-Only Hero Banner (Under 768px) */
+    .mobile-hero {
+      display: none; /* Controlled by Media Query */
+    }
+    
+    /* Desktop Hero (768px and Above) */
+    .desktop-hero {
+      min-height: 85vh;
+      background: linear-gradient(135deg, var(--bg-dark) 0%, #11111E 50%, #1E1005 100%);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      padding: 60px 5% 80px;
+    }
+    .desktop-hero::before {
+      content: '';
+      position: absolute;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(255, 107, 0, 0.08) 0%, transparent 70%);
+      border-radius: 50%;
+      top: -150px;
+      right: -100px;
+    }
+    .dh-dots {
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+      background-size: 32px 32px;
+      pointer-events: none;
+    }
+    .dh-container {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 60px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      width: 100%;
+    }
+    .dh-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 107, 0, 0.12);
+      border: 1px solid rgba(255, 107, 0, 0.3);
+      border-radius: 50px;
+      padding: 6px 16px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--saffron);
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      animation: fadeInUp 0.6s ease both;
+    }
+    .dh-badge .dot {
+      width: 8px;
+      height: 8px;
+      background: var(--saffron);
+      border-radius: 50%;
+      animation: pulseBlink 1.5s infinite;
+    }
+    @keyframes pulseBlink {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.3; transform: scale(1.2); }
+    }
+    .desktop-hero h1 {
+      font-size: clamp(2.5rem, 4.5vw, 3.8rem);
+      font-weight: 900;
+      line-height: 1.15;
+      color: var(--white);
+      margin-bottom: 18px;
+      animation: fadeInUp 0.7s ease 0.1s both;
+    }
+    .desktop-hero h1 .highlight {
+      color: var(--saffron);
+      background: linear-gradient(135deg, var(--saffron) 0%, var(--gold) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .dh-sub {
+      font-size: 1.05rem;
+      color: rgba(255, 255, 255, 0.75);
+      line-height: 1.7;
+      margin-bottom: 30px;
+      animation: fadeInUp 0.7s ease 0.2s both;
+      font-family: var(--font-inter);
+    }
+    .dh-offer-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: linear-gradient(135deg, var(--saffron), var(--saffron-dark));
+      color: var(--white);
+      padding: 10px 22px;
+      border-radius: 50px;
+      font-size: 0.93rem;
+      font-weight: 700;
+      margin-bottom: 32px;
+      animation: fadeInUp 0.7s ease 0.3s both;
+      box-shadow: 0 4px 20px rgba(255, 107, 0, 0.35);
+    }
+    .dh-offer-pill .off-badge {
+      background: var(--white);
+      color: var(--saffron-dark);
+      border-radius: 50px;
+      padding: 2px 12px;
+      font-weight: 900;
+      font-size: 0.98rem;
+    }
+    .dh-btns {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      animation: fadeInUp 0.7s ease 0.4s both;
+    }
+    
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: var(--bg-dark);
+      padding: 16px 36px;
+      border-radius: 50px;
+      font-weight: 800;
+      font-size: 1.05rem;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      transition: var(--transition-smooth);
+      box-shadow: 0 6px 25px rgba(229, 169, 60, 0.35);
+    }
+    .btn-gold:hover {
+      transform: translateY(-3px) scale(1.03);
+      box-shadow: 0 10px 35px rgba(229, 169, 60, 0.5);
+    }
+    .btn-gold svg {
+      width: 20px;
+      height: 20px;
+      fill: var(--bg-dark);
+    }
+    
+    .btn-wa-hero {
+      background: var(--wa-green);
+      color: var(--white);
+      padding: 16px 36px;
+      border-radius: 50px;
+      font-weight: 800;
+      font-size: 1.05rem;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      transition: var(--transition-smooth);
+      box-shadow: 0 6px 25px rgba(37, 211, 102, 0.3);
+      animation: waPulsate 2.5s ease-in-out infinite;
+    }
+    .btn-wa-hero:hover {
+      background: var(--wa-green-dark);
+      transform: translateY(-3px);
+      animation: none;
+    }
+    .btn-wa-hero svg {
+      width: 22px;
+      height: 22px;
+      fill: var(--white);
+    }
+    @keyframes waPulsate {
+      0%, 100% { box-shadow: 0 6px 25px rgba(37, 211, 102, 0.3); }
+      50% { box-shadow: 0 6px 40px rgba(37, 211, 102, 0.6); }
+    }
+    
+    .dh-image-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      animation: fadeInRight 0.8s ease 0.3s both;
+    }
+    @keyframes fadeInRight {
+      from { opacity: 0; transform: translateX(40px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    
+    .dh-img-wrapper {
+      position: relative;
+      border-radius: 28px;
+      border: 4px solid rgba(255, 255, 255, 0.05);
+      box-shadow: 0 30px 80px rgba(0,0,0,0.5);
+      max-width: 480px;
+      width: 100%;
+      overflow: hidden;
+    }
+    .dh-img-wrapper img {
+      width: 100%;
+      height: auto;
+      display: block;
+      transition: transform 0.8s;
+    }
+    .dh-img-wrapper:hover img {
+      transform: scale(1.05);
+    }
+    .dh-badge-spin {
+      position: absolute;
+      top: -20px;
+      right: -20px;
+      width: 96px;
+      height: 96px;
+      background: linear-gradient(135deg, var(--saffron), var(--gold));
+      border-radius: 50%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      color: var(--bg-dark);
+      font-size: 0.72rem;
+      text-align: center;
+      box-shadow: 0 8px 25px rgba(255, 107, 0, 0.4);
+      animation: rotateContinuous 12s linear infinite;
+      border: 4px solid var(--white);
+      z-index: 10;
+    }
+    .dh-badge-spin .big {
+      font-size: 1.6rem;
+      line-height: 1;
+      font-weight: 900;
+    }
+    @keyframes rotateContinuous {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    
+    .dh-stats {
+      display: flex;
+      gap: 28px;
+      margin-top: 42px;
+      animation: fadeInUp 0.7s ease 0.5s both;
+      flex-wrap: wrap;
+    }
+    .dh-stat-item .val {
+      font-size: 1.8rem;
+      font-weight: 900;
+      color: var(--saffron);
+      line-height: 1;
+    }
+    .dh-stat-item .lbl {
+      font-size: 0.76rem;
+      color: rgba(255, 255, 255, 0.6);
+      font-family: var(--font-inter);
+      font-weight: 500;
+      margin-top: 3px;
+    }
+    .dh-stat-sep {
+      width: 1px;
+      background: rgba(255, 255, 255, 0.15);
+      align-self: stretch;
+    }
+    
+    /* Trust Bar */
+    .trust-bar {
+      background: var(--bg-dark-light);
+      padding: 24px 5%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    }
+    .tb-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .tb-icon {
+      width: 44px;
+      height: 44px;
+      background: rgba(255, 107, 0, 0.1);
+      border: 1px solid rgba(255, 107, 0, 0.2);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .tb-icon svg {
+      width: 22px;
+      height: 22px;
+      fill: var(--saffron);
+    }
+    .tb-info strong {
+      display: block;
+      font-size: 0.93rem;
+      font-weight: 700;
+      color: var(--white);
+    }
+    .tb-info small {
+      display: block;
+      font-size: 0.73rem;
+      color: rgba(255, 255, 255, 0.55);
+      font-family: var(--font-inter);
+      margin-top: 1px;
+    }
+    .tb-sep {
+      width: 1px;
+      height: 40px;
+      background: rgba(255, 255, 255, 0.1);
+    }
+    
+    /* Shared Section styling */
+    section {
+      padding: 80px 5%;
+    }
+    .sec-tag {
+      display: inline-block;
+      background: rgba(255, 107, 0, 0.08);
+      border: 1px solid rgba(255, 107, 0, 0.25);
+      color: var(--saffron);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: 50px;
+      margin-bottom: 14px;
+    }
+    .sec-title {
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      font-weight: 900;
+      color: var(--bg-dark);
+      line-height: 1.25;
+      margin-bottom: 14px;
+    }
+    .sec-title .highlight {
+      color: var(--saffron);
+    }
+    .sec-sub {
+      font-size: 1rem;
+      color: var(--text-muted);
+      font-family: var(--font-inter);
+      line-height: 1.7;
+      max-width: 580px;
+    }
+    .sec-head {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+    .sec-head .sec-sub {
+      margin: 0 auto;
+    }
+    
+    /* SPA Food Menu Section */
+    .menu-sec {
+      background: var(--white);
+    }
+    
+    .menu-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+    }
+    
+    .tab-btn {
+      background: var(--light-cream);
+      border: 1px solid rgba(0, 0, 0, 0.06);
+      color: var(--text-dark);
+      font-family: var(--font-outfit);
+      font-size: 0.95rem;
+      font-weight: 700;
+      padding: 12px 24px;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: var(--transition-smooth);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.02);
+    }
+    .tab-btn:hover {
+      background: rgba(255, 107, 0, 0.05);
+      border-color: rgba(255, 107, 0, 0.2);
+    }
+    .tab-btn.active {
+      background: var(--saffron);
+      color: var(--white);
+      border-color: var(--saffron);
+      box-shadow: 0 8px 20px rgba(255, 107, 0, 0.3);
+    }
+    
+    .menu-grid {
+      display: none;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 28px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .menu-grid.active {
+      display: grid;
+      animation: fadeInMenu 0.4s ease forwards;
+    }
+    @keyframes fadeInMenu {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    .menu-card {
+      background: var(--light-cream);
+      border-radius: 24px;
+      padding: 24px;
+      border: 1px solid rgba(12, 27, 62, 0.04);
+      transition: var(--transition-smooth);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+    }
+    .menu-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-premium);
+      background: var(--white);
+      border-color: rgba(255, 107, 0, 0.15);
+    }
+    .mc-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 12px;
+    }
+    .mc-icon {
+      font-size: 2rem;
+      background: rgba(255, 107, 0, 0.08);
+      width: 54px;
+      height: 54px;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(255, 107, 0, 0.15);
+    }
+    .mc-price {
+      font-size: 1.35rem;
+      font-weight: 900;
+      color: var(--saffron);
+    }
+    .menu-card h3 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--bg-dark);
+      margin-bottom: 8px;
+    }
+    .menu-card p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      font-family: var(--font-inter);
+      line-height: 1.6;
+      margin-bottom: 24px;
+      flex-grow: 1;
+    }
+    .mc-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .btn-add-cart {
+      flex-grow: 1;
+      background: var(--bg-dark);
+      color: var(--white);
+      border: none;
+      padding: 12px 20px;
+      border-radius: 50px;
+      font-family: var(--font-outfit);
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: var(--transition-smooth);
+    }
+    .btn-add-cart:hover {
+      background: var(--saffron);
+      box-shadow: 0 6px 15px rgba(255, 107, 0, 0.35);
+    }
+    .btn-add-cart svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+    .quantity-control {
+      display: none; /* hidden until item added */
+      align-items: center;
+      background: var(--saffron);
+      color: var(--white);
+      border-radius: 50px;
+      padding: 2px;
+      box-shadow: 0 4px 12px rgba(255, 107, 0, 0.25);
+    }
+    .quantity-control.active {
+      display: flex;
+    }
+    .q-btn {
+      background: none;
+      border: none;
+      color: var(--white);
+      font-size: 1.2rem;
+      font-weight: 900;
+      width: 32px;
+      height: 32px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      transition: background 0.2s;
+    }
+    .q-btn:hover {
+      background: rgba(255, 255, 255, 0.15);
+    }
+    .q-val {
+      font-weight: 800;
+      font-size: 0.95rem;
+      min-width: 24px;
+      text-align: center;
+    }
+    
+    /* Saffron Special Banner Area (Rebranding features) */
+    .features-promo {
+      background: var(--light-cream);
+    }
+    .promo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 28px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .promo-card {
+      background: var(--white);
+      border-radius: 24px;
+      padding: 36px 28px;
+      border: 1px solid rgba(13, 27, 62, 0.05);
+      transition: var(--transition-smooth);
+      position: relative;
+    }
+    .promo-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-premium);
+      border-color: rgba(255, 107, 0, 0.1);
+    }
+    .promo-icon {
+      width: 58px;
+      height: 58px;
+      background: linear-gradient(135deg, var(--bg-dark), var(--bg-dark-light));
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 22px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+    }
+    .promo-icon.saffron {
+      background: linear-gradient(135deg, var(--saffron), var(--saffron-dark));
+    }
+    .promo-icon.gold {
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+    }
+    .promo-icon svg {
+      width: 26px;
+      height: 26px;
+      fill: var(--white);
+    }
+    .promo-icon.gold svg {
+      fill: var(--bg-dark);
+    }
+    .promo-card h3 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--bg-dark);
+      margin-bottom: 10px;
+    }
+    .promo-card p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      font-family: var(--font-inter);
+      line-height: 1.6;
+    }
+    
+    /* Rebranded Saffron Offer Banner Section */
+    .offer-sec {
+      background: linear-gradient(135deg, var(--bg-dark) 0%, #171725 60%, #281504 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    .offer-sec::before {
+      content: '';
+      position: absolute;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(255, 107, 0, 0.09) 0%, transparent 65%);
+      top: -200px;
+      right: -100px;
+      border-radius: 50%;
+    }
+    .oi {
+      position: relative;
+      z-index: 2;
+      max-width: 900px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .oi .sec-tag {
+      border-color: rgba(255, 255, 255, 0.15);
+      color: rgba(255, 255, 255, 0.8);
+      background: rgba(255, 255, 255, 0.03);
+    }
+    .oi .sec-title {
+      color: var(--white);
+    }
+    .dcirc {
+      width: 150px;
+      height: 150px;
+      background: linear-gradient(135deg, var(--saffron), var(--gold));
+      border-radius: 50%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin: 32px auto;
+      box-shadow: 0 0 50px rgba(255, 107, 0, 0.35);
+      animation: floatMotion 3s ease-in-out infinite;
+      border: 4px solid var(--white);
+    }
+    @keyframes floatMotion {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+    .dcirc .big {
+      font-size: 2.8rem;
+      font-weight: 900;
+      color: var(--bg-dark);
+      line-height: 1;
+    }
+    .dcirc .off {
+      font-size: 0.95rem;
+      font-weight: 800;
+      color: var(--bg-dark);
+      letter-spacing: 1px;
+    }
+    .otxt {
+      color: rgba(255, 255, 255, 0.75);
+      font-size: 1.02rem;
+      font-family: var(--font-inter);
+      line-height: 1.7;
+      max-width: 580px;
+      margin: 0 auto 36px;
+    }
+    .steps {
+      display: flex;
+      justify-content: center;
+      gap: 32px;
+      flex-wrap: wrap;
+      margin-bottom: 42px;
+    }
+    .step {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+    .snum {
+      width: 44px;
+      height: 44px;
+      background: rgba(255, 107, 0, 0.15);
+      border: 2px solid var(--saffron);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      font-weight: 900;
+      color: var(--saffron);
+    }
+    .step span {
+      font-size: 0.83rem;
+      color: rgba(255, 255, 255, 0.7);
+      font-family: var(--font-inter);
+      font-weight: 500;
+    }
+    .btn-claim {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--wa-green);
+      color: var(--white);
+      padding: 18px 48px;
+      border-radius: 50px;
+      font-size: 1.1rem;
+      font-weight: 800;
+      text-decoration: none;
+      transition: var(--transition-smooth);
+      box-shadow: 0 8px 30px rgba(37, 211, 102, 0.45);
+      animation: waPulsate 2.5s ease-in-out infinite;
+    }
+    .btn-claim:hover {
+      background: var(--wa-green-dark);
+      transform: translateY(-3px);
+      animation: none;
+    }
+    .btn-claim svg {
+      width: 24px;
+      height: 24px;
+      fill: var(--white);
+    }
+    .tnote {
+      margin-top: 18px;
+      font-size: 0.8rem;
+      color: rgba(255, 255, 255, 0.4);
+      font-family: var(--font-inter);
+    }
+    
+    /* Food Reviews Section */
+    .reviews-sec {
+      background: var(--light-cream);
+    }
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 24px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .review-card {
+      background: var(--white);
+      border-radius: 24px;
+      padding: 32px 26px;
+      border: 1px solid rgba(13, 27, 62, 0.05);
+      transition: var(--transition-smooth);
+    }
+    .review-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-premium);
+    }
+    .stars {
+      color: var(--gold);
+      font-size: 0.9rem;
+      letter-spacing: 2px;
+      margin-bottom: 8px;
+    }
+    .qm {
+      font-size: 3.5rem;
+      color: var(--saffron);
+      line-height: 0.7;
+      font-family: Georgia, serif;
+      font-weight: 900;
+      opacity: 0.3;
+      margin-bottom: 4px;
+    }
+    .rtxt {
+      font-size: 0.93rem;
+      color: var(--text-muted);
+      font-family: var(--font-inter);
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+    .rautor {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .av {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 1.05rem;
+      color: var(--white);
+      flex-shrink: 0;
+    }
+    .av1 { background: linear-gradient(135deg, var(--bg-dark), var(--saffron)); }
+    .av2 { background: linear-gradient(135deg, var(--saffron), var(--gold)); }
+    .av3 { background: linear-gradient(135deg, var(--gold), var(--bg-dark)); color: var(--bg-dark); }
+    .rname {
+      font-weight: 800;
+      font-size: 0.93rem;
+      color: var(--bg-dark);
+    }
+    .rsub {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      font-family: var(--font-inter);
+    }
+    
+    /* Footer */
+    footer {
+      background: var(--bg-dark);
+      color: rgba(255, 255, 255, 0.55);
+      text-align: center;
+      padding: 30px 5%;
+      font-size: 0.83rem;
+      font-family: var(--font-inter);
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    footer a {
+      color: var(--saffron);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    footer a:hover {
+      color: var(--gold);
+      text-decoration: underline;
+    }
+    footer strong {
+      color: var(--white);
+    }
+    
+    /* Cart Bottom Bar */
+    .cart-bar {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(120px);
+      width: 90%;
+      max-width: 580px;
+      background: rgba(12, 12, 18, 0.95);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 107, 0, 0.3);
+      border-radius: 50px;
+      padding: 10px 14px 10px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      z-index: 999;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+      transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+    .cart-bar.active {
+      transform: translateX(-50%) translateY(0);
+    }
+    .cart-info {
+      display: flex;
+      flex-direction: column;
+      color: var(--white);
+    }
+    .cart-count {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 1px;
+    }
+    .cart-total {
+      font-size: 1.25rem;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .cart-total del {
+      font-size: 0.88rem;
+      color: rgba(255, 255, 255, 0.4);
+      font-weight: 500;
+    }
+    .cart-discount {
+      font-size: 0.72rem;
+      color: var(--wa-green);
+      font-family: var(--font-inter);
+      font-weight: 600;
+    }
+    .cart-btn {
+      background: var(--saffron);
+      color: var(--white);
+      border: none;
+      padding: 12px 28px;
+      border-radius: 50px;
+      font-family: var(--font-outfit);
+      font-weight: 800;
+      font-size: 0.95rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: var(--transition-smooth);
+      box-shadow: 0 4px 15px rgba(255, 107, 0, 0.3);
+    }
+    .cart-btn:hover {
+      background: var(--saffron-dark);
+      transform: scale(1.02);
+    }
+    .cart-btn svg {
+      width: 18px;
+      height: 18px;
+      fill: var(--white);
+      transition: transform 0.3s;
+    }
+    .cart-btn:hover svg {
+      transform: translateX(3px);
+    }
+    
+    /* Popups / Modals */
+    .popup-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 12, 30, 0.85);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      z-index: 99999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.4s;
+    }
+    .popup-overlay.active {
+      opacity: 1;
+      pointer-events: all;
+    }
+    .popup-box {
+      background: var(--white);
+      border-radius: 28px;
+      max-width: 480px;
+      width: 100%;
+      overflow: hidden;
+      position: relative;
+      transform: scale(0.8) translateY(30px);
+      transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+      box-shadow: 0 40px 100px rgba(0,0,0,0.5);
+    }
+    .popup-overlay.active .popup-box {
+      transform: scale(1) translateY(0);
+    }
+    .popup-head {
+      background: linear-gradient(135deg, var(--bg-dark) 0%, #1D1D2C 100%);
+      padding: 32px 32px 26px;
+      text-align: center;
+      position: relative;
+    }
+    .popup-head::after {
+      content: '';
+      position: absolute;
+      bottom: -1px;
+      left: 0;
+      right: 0;
+      height: 30px;
+      background: var(--white);
+      border-radius: 30px 30px 0 0;
+    }
+    .popup-close {
+      position: absolute;
+      top: 14px;
+      right: 16px;
+      width: 34px;
+      height: 34px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: var(--white);
+      font-size: 1.1rem;
+      font-weight: 700;
+      transition: background 0.2s;
+      z-index: 10;
+      user-select: none;
+    }
+    .popup-close:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+    .popup-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(135deg, var(--saffron), var(--gold));
+      color: var(--bg-dark);
+      padding: 6px 18px;
+      border-radius: 50px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .popup-head h2 {
+      font-size: 1.6rem;
+      font-weight: 900;
+      color: var(--white);
+      line-height: 1.2;
+      margin-bottom: 6px;
+    }
+    .popup-head h2 span {
+      color: var(--saffron);
+    }
+    .popup-sub {
+      font-size: 0.88rem;
+      color: rgba(255, 255, 255, 0.65);
+      font-family: var(--font-inter);
+    }
+    .popup-body {
+      padding: 10px 32px 32px;
+    }
+    
+    .order-summary-box {
+      background: var(--light-cream);
+      border: 1px dashed var(--saffron);
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 20px;
+      max-height: 160px;
+      overflow-y: auto;
+    }
+    .summary-title {
+      font-size: 0.83rem;
+      font-weight: 800;
+      color: var(--text-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+      padding-bottom: 4px;
+    }
+    .summary-list {
+      list-style: none;
+      font-family: var(--font-inter);
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .summary-item {
+      display: flex;
+      justify-content: space-between;
+    }
+    .summary-totals {
+      margin-top: 10px;
+      border-top: 1px solid rgba(0, 0, 0, 0.05);
+      padding-top: 8px;
+      font-weight: 800;
+      color: var(--bg-dark);
+      font-size: 0.9rem;
+    }
+    .summary-discount {
+      color: var(--wa-green-dark);
+      font-size: 0.82rem;
+      display: flex;
+      justify-content: space-between;
+      margin-top: 2px;
+    }
+    
+    .popup-form {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .input-grp {
+      position: relative;
+    }
+    .input-grp input {
+      width: 100%;
+      padding: 14px 18px 14px 44px;
+      border: 2px solid rgba(12, 27, 62, 0.08);
+      border-radius: 14px;
+      font-family: var(--font-outfit);
+      font-size: 0.93rem;
+      font-weight: 500;
+      color: var(--text-dark);
+      background: var(--light-cream);
+      outline: none;
+      transition: var(--transition-smooth);
+    }
+    .input-grp input:focus {
+      border-color: var(--saffron);
+      background: var(--white);
+    }
+    .input-grp svg {
+      position: absolute;
+      left: 16px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 18px;
+      height: 18px;
+      fill: var(--text-muted);
+      pointer-events: none;
+      transition: fill 0.3s;
+    }
+    .input-grp input:focus ~ svg {
+      fill: var(--saffron);
+    }
+    
+    .btn-pop-wa {
+      background: var(--wa-green);
+      color: var(--white);
+      padding: 15px;
+      border-radius: 14px;
+      font-family: var(--font-outfit);
+      font-size: 1rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      cursor: pointer;
+      border: none;
+      transition: var(--transition-smooth);
+      box-shadow: 0 6px 20px rgba(37, 211, 102, 0.3);
+      text-decoration: none;
+    }
+    .btn-pop-wa:hover {
+      background: var(--wa-green-dark);
+      transform: translateY(-2px);
+    }
+    .btn-pop-wa svg {
+      width: 22px;
+      height: 22px;
+      fill: var(--white);
+    }
+    .pop-priv {
+      text-align: center;
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      margin-top: 10px;
+      font-family: var(--font-inter);
+    }
+    .pop-priv svg {
+      width: 12px;
+      height: 12px;
+      fill: var(--text-muted);
+      vertical-align: middle;
+      margin-right: 4px;
+    }
+    .pop-skip {
+      text-align: center;
+      margin-top: 12px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      font-family: var(--font-inter);
+    }
+    .pop-skip a {
+      color: var(--bg-dark);
+      text-decoration: underline;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    
+    /* Float Floating WhatsApp Icon */
+    .float-wa {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 998;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 10px;
+    }
+    .float-wa-tip {
+      background: var(--bg-dark);
+      color: var(--white);
+      padding: 6px 14px;
+      border-radius: 50px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      white-space: nowrap;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      opacity: 0;
+      transform: translateX(10px);
+      transition: var(--transition-smooth);
+      pointer-events: none;
+    }
+    .float-wa:hover .float-wa-tip {
+      opacity: 1;
+      transform: translateX(0);
+    }
+    .float-wa-btn {
+      width: 60px;
+      height: 60px;
+      background: var(--wa-green);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      box-shadow: 0 6px 25px rgba(37, 211, 102, 0.45);
+      animation: waFloatAnimation 2s ease-in-out infinite;
+      border: 3px solid rgba(255, 255, 255, 0.2);
+      position: relative;
+    }
+    .float-wa-btn svg {
+      width: 30px;
+      height: 30px;
+      fill: var(--white);
+    }
+    @keyframes waFloatAnimation {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.08); }
+    }
+    .float-wa-btn::before {
+      content: '';
+      position: absolute;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: var(--wa-green);
+      opacity: 0.4;
+      animation: rippleAnimation 2s ease-out infinite;
+    }
+    @keyframes rippleAnimation {
+      0% { transform: scale(1); opacity: 0.4; }
+      100% { transform: scale(2); opacity: 0; }
+    }
+    
+    /* Media Queries for Responsive Hero & Spa Layouts */
+    
+    /* Desktop Screens Hide Mobile Hero */
+    @media (min-width: 768px) {
+      .mobile-hero {
+        display: none !important;
+      }
+      .desktop-hero {
+        display: flex !important;
+      }
+    }
+    
+    /* Mobile Screens Custom Hero Image and Display Settings (Under 768px) */
+    @media (max-width: 767px) {
+      .desktop-hero {
+        display: none !important;
+      }
+      
+      nav {
+        padding: 12px 4%;
+      }
+      .nav-phone {
+        display: none;
+      }
+      .btn-nav-wa {
+        padding: 8px 16px;
+        font-size: 0.8rem;
+      }
+      .nav-left .brand-text strong {
+        font-size: 1.15rem;
+      }
+      
+      section {
+        padding: 56px 4%;
+      }
+      
+      /* Mobile Hero Implementation (High-Converting Mobile Layout) */
+      .mobile-hero {
+        display: flex !important;
+        flex-direction: column;
+        justify-content: flex-end;
+        min-height: 80vh;
+        position: relative;
+        overflow: hidden;
+        padding: 40px 20px 50px;
+      }
+      .mh-bg-container {
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+        background-color: var(--bg-dark);
+      }
+      .mh-bg-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+        filter: brightness(0.42) contrast(1.05);
+      }
+      .mh-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(to top, 
+          rgba(12, 12, 18, 1) 0%, 
+          rgba(12, 12, 18, 0.75) 45%, 
+          rgba(255, 107, 0, 0.15) 100%);
+      }
+      .mh-content {
+        position: relative;
+        z-index: 2;
+        text-align: center;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        animation: fadeInUp 0.8s ease;
+      }
+      .mh-tag {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background: rgba(255, 107, 0, 0.2);
+        border: 1px solid rgba(255, 107, 0, 0.4);
+        border-radius: 50px;
+        padding: 6px 14px;
+        font-size: 0.72rem;
+        font-weight: 700;
+        color: var(--saffron);
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        margin-bottom: 14px;
+      }
+      .mh-title {
+        font-size: 2.2rem;
+        font-weight: 900;
+        color: var(--white);
+        line-height: 1.15;
+        margin-bottom: 12px;
+      }
+      .mh-title span {
+        color: var(--saffron);
+        display: block;
+        background: linear-gradient(135deg, var(--saffron) 0%, var(--gold) 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .mh-sub {
+        font-size: 0.92rem;
+        color: rgba(255, 255, 255, 0.85);
+        font-family: var(--font-inter);
+        margin-bottom: 22px;
+        line-height: 1.5;
+        max-width: 320px;
+      }
+      .mh-features {
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+        margin-bottom: 30px;
+        flex-wrap: wrap;
+      }
+      .mh-features span {
+        font-size: 0.72rem;
+        font-weight: 700;
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        color: var(--white);
+        padding: 5px 12px;
+        border-radius: 50px;
+      }
+      .mh-cta-btn {
+        width: 100%;
+        max-width: 300px;
+        background: var(--wa-green);
+        color: var(--white);
+        padding: 16px 20px;
+        border-radius: 50px;
+        font-weight: 800;
+        font-size: 1.1rem;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+        transition: var(--transition-smooth);
+        animation: waPulsate 2.5s ease-in-out infinite;
+      }
+      .mh-cta-btn:hover {
+        background: var(--wa-green-dark);
+      }
+      .mh-cta-btn svg {
+        width: 22px;
+        height: 22px;
+        fill: var(--white);
+      }
+      
+      .trust-bar {
+        gap: 20px;
+        padding: 20px 4%;
+      }
+      .tb-sep {
+        display: none;
+      }
+      .tb-item {
+        width: 100%;
+        justify-content: center;
+      }
+      
+      .menu-tabs {
+        gap: 8px;
+      }
+      .tab-btn {
+        padding: 10px 18px;
+        font-size: 0.85rem;
+      }
+      
+      .popup-box {
+        border-radius: 20px;
+      }
+      .popup-head {
+        padding: 26px 20px 20px;
+      }
+      .popup-body {
+        padding: 10px 20px 24px;
+      }
+      
+      .cart-bar {
+        width: 92%;
+        bottom: 16px;
+        padding: 8px 10px 8px 18px;
+      }
+      .cart-total {
+        font-size: 1.1rem;
+      }
+      .cart-btn {
+        padding: 10px 20px;
+        font-size: 0.88rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="ann-bar">
+    🔱 <b>महादेव 10% Discount Instant</b> on First Order | 📞 24/7 Hot Food Delivery Available | ⚡ Fast, Safe &amp; Secure
+  </div>
+
+  <!-- Sticky Navbar -->
+  <nav>
+    <div class="nav-left">
+      <div class="badge">24X7<br>🔱</div>
+      <div class="brand-text">
+        <strong>Tirupati महादेव</strong>
+        <span>Restorant &amp; Delivery</span>
+      </div>
+    </div>
+    <div class="nav-right">
+      <a href="tel:+919999999999" class="nav-phone">
+        <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.39 21 3 13.61 3 4.5a1 1 0 011-1H7.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.24 1.01l-2.21 2.2z"/></svg>
+        +91 99999 99999
+      </a>
+      <a href="https://wa.me/919999999999?text=Namaste%20Tirupati%20Mahadev%20Restorant!%20%F0%9F%99%8F%20I%20want%20to%20book%20food." class="btn-nav-wa" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp Order
+      </a>
+    </div>
+  </nav>
+
+  <!-- Mobile-Only Hero Banner (Displays ONLY on screens < 768px) -->
+  <section class="mobile-hero">
+    <div class="mh-bg-container">
+      <img src="tirupati_mahadev_hero.png" alt="Tirupati महादेव Restorant Food Banner" class="mh-bg-img" />
+      <div class="mh-overlay"></div>
+    </div>
+    <div class="mh-content">
+      <div class="mh-tag">🔱 Tirupati महादेव Restorant</div>
+      <h1 class="mh-title">महादेव <span>10% Discount</span> Instant</h1>
+      <p class="mh-sub">Experience divine flavors cooked with love. Hot, fresh, and delivered 24/7.</p>
+      <div class="mh-features">
+        <span>⚡ Fast</span>
+        <span>🛡️ Safe</span>
+        <span>🔒 Secure</span>
+        <span>⏱️ 24/7 Live</span>
+      </div>
+      <a href="#menu" class="mh-cta-btn" id="mob-cta-trigger">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Get It Now
+      </a>
+    </div>
+  </section>
+
+  <!-- Desktop/Tablet Hero Section (Displays ONLY on screens >= 768px) -->
+  <section class="desktop-hero" id="home">
+    <div class="dh-dots"></div>
+    <div class="dh-container">
+      <div>
+        <div class="dh-badge"><span class="dot"></span> Live Kitchen &amp; 24/7 Delivery</div>
+        <h1>Indulge In Divine Taste<br>From <span class="highlight">Tirupati महादेव</span></h1>
+        <p class="dh-sub">Experience the authentic aromatic Indian delicacies slow-cooked with fresh local ingredients. Order now, get it fast, secure, and hot at your doorstep.</p>
+        
+        <div class="dh-offer-pill">
+          🔱 महादेव Special Deal <span class="off-badge">10% OFF</span> Claim Instantly
+        </div>
+        
+        <div class="dh-btns">
+          <a href="#menu" class="btn-gold">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg>
+            Explore Food Menu
+          </a>
+          <a href="https://wa.me/919999999999?text=Namaste%20Tirupati%20Mahadev%20Restorant!%20%F0%9F%99%8F%20I%20want%20to%20order%20food%20with%2010%25%20discount." class="btn-wa-hero" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Order on WhatsApp
+          </a>
+        </div>
+        
+        <div class="dh-stats">
+          <div class="dh-stat-item"><div class="val">100%</div><div class="lbl">Veg Hygiene</div></div>
+          <div class="dh-stat-sep"></div>
+          <div class="dh-stat-item"><div class="val">24/7</div><div class="lbl">Delivery Open</div></div>
+          <div class="dh-stat-sep"></div>
+          <div class="dh-stat-item"><div class="val">4.9★</div><div class="lbl">Customer Rating</div></div>
+          <div class="dh-stat-sep"></div>
+          <div class="dh-stat-item"><div class="val">&lt;25m</div><div class="lbl">Avg Delivery Time</div></div>
+        </div>
+      </div>
+      <div class="dh-image-container">
+        <div class="dh-img-wrapper">
+          <img src="tirupati_mahadev_hero.png" alt="Tirupati महादेव Delicious Food Grid"/>
+          <div class="dh-badge-spin"><span class="big">10%</span><span>OFF</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Badges Bar -->
+  <div class="trust-bar">
+    <div class="tb-item">
+      <div class="tb-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/></svg>
+      </div>
+      <div class="tb-info">
+        <strong>Lightning Fast</strong>
+        <small>Dispatched in minutes</small>
+      </div>
+    </div>
+    <div class="tb-sep"></div>
+    <div class="tb-item">
+      <div class="tb-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+      </div>
+      <div class="tb-info">
+        <strong>100% Safe &amp; Secure</strong>
+        <small>Sanitized, hygienic kitchen</small>
+      </div>
+    </div>
+    <div class="tb-sep"></div>
+    <div class="tb-item">
+      <div class="tb-icon">
+        <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zm3.3 14.79L11 13.5V7h1.5v5.78l3.7 2.22-.91 1.79z"/></svg>
+      </div>
+      <div class="tb-info">
+        <strong>24/7 Delivery</strong>
+        <small>Always available around clock</small>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive SPA Food Menu Section -->
+  <section class="menu-sec" id="menu">
+    <div class="sec-head">
+      <div class="sec-tag">Authentic Taste</div>
+      <h2 class="sec-title">🔱 Book Food from <span class="highlight">महादेव</span></h2>
+      <p class="sec-sub">Pick your favorite dishes, customize your quantities, and check out directly on WhatsApp with your instant 10% discount applied.</p>
+    </div>
+
+    <!-- Category Tabs -->
+    <div class="menu-tabs">
+      <button class="tab-btn active" data-tab="starters">🍢 Starters</button>
+      <button class="tab-btn" data-tab="mains">🍛 Mains</button>
+      <button class="tab-btn" data-tab="breads">🫓 Breads &amp; Rice</button>
+      <button class="tab-btn" data-tab="drinks">🥤 Drinks &amp; Sweets</button>
+    </div>
+
+    <!-- Starters -->
+    <div class="menu-grid active" id="tab-starters">
+      <!-- RENDERED BY JAVASCRIPT FOR PREMIUM SPA EXPERIENCE -->
+    </div>
+    
+    <!-- Mains -->
+    <div class="menu-grid" id="tab-mains"></div>
+    
+    <!-- Breads -->
+    <div class="menu-grid" id="tab-breads"></div>
+    
+    <!-- Drinks -->
+    <div class="menu-grid" id="tab-drinks"></div>
+  </section>
+
+  <!-- Rebranded Saffron Features/Promo Section -->
+  <section class="features-promo" id="why-us">
+    <div class="sec-head">
+      <div class="sec-tag">Our Guarantee</div>
+      <h2 class="sec-title">Fast, Safe &amp; Secure <span class="highlight">24/7 Service</span></h2>
+      <p class="sec-sub">Why Tirupati महादेव is the top choice for thousands of food lovers.</p>
+    </div>
+    <div class="promo-grid">
+      <div class="promo-card">
+        <div class="promo-icon saffron">
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
+        </div>
+        <h3>Lightning Fast Kitchen</h3>
+        <p>Your food is packed fresh and dispatched instantly. Expect steaming hot meals delivered in under 25 minutes.</p>
+      </div>
+      <div class="promo-card">
+        <div class="promo-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+        </div>
+        <h3>Hygienic and Secure Packing</h3>
+        <p>We implement contactless packing in tamper-proof secure containers. 100% hygiene and safety assured.</p>
+      </div>
+      <div class="promo-card">
+        <div class="promo-icon gold">
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+        </div>
+        <h3>24x7 Support and Delivery</h3>
+        <p>Craving food at 3 AM? We've got you covered. No holidays, no off-hours. Authentic gourmet meals 24/7/365.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rebranded Promo / discount Section -->
+  <section class="offer-sec" id="offer">
+    <div class="oi">
+      <div class="sec-tag">🔱 Divine Blessings Deal</div>
+      <h2 class="sec-title">Instant 10% Discount from <span class="highlight">महादेव</span></h2>
+      <div class="dcirc"><span class="big">10%</span><span class="off">OFF</span></div>
+      <p class="otxt">Book your food order today and automatically get an instant 10% discount on the entire menu. Place order securely via WhatsApp.</p>
+      <div class="steps">
+        <div class="step"><div class="snum">1</div><span>Select Food</span></div>
+        <div class="step"><div class="snum">2</div><span>Review Cart</span></div>
+        <div class="step"><div class="snum">3</div><span>Send WhatsApp</span></div>
+        <div class="step"><div class="snum">4</div><span>Get 10% OFF</span></div>
+      </div>
+      <a href="#menu" class="btn-claim" id="claim-offer-btn">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Claim 10% Discount Now
+      </a>
+      <p class="tnote">Discount applies automatically during WhatsApp order submission.</p>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="reviews-sec" id="reviews">
+    <div class="sec-head">
+      <div class="sec-tag">Customer Love</div>
+      <h2 class="sec-title">What Our <span class="highlight">Happy Foodies</span> Say</h2>
+      <p class="sec-sub">Real reviews from people who love Tirupati महादेव food and reliable service.</p>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <div class="qm">“</div>
+        <p class="rtxt">Absolutely divine Paneer Tikka! Ordered it at 2 AM and the food was delivered piping hot within 20 minutes. The instant 10% discount on WhatsApp checkout was awesome.</p>
+        <div class="rautor">
+          <div class="av av1">R</div>
+          <div>
+            <div class="rname">Rohan Sharma</div>
+            <div class="rsub">Late Night Foodie</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <div class="qm">“</div>
+        <p class="rtxt">Tirupati's interactive WhatsApp cart is extremely smart. I customized my Naans and Paneer Curry, filled in my delivery address, and got confirmation on WhatsApp in seconds. Brilliant SPA!</p>
+        <div class="rautor">
+          <div class="av av2">A</div>
+          <div>
+            <div class="rname">Anjali Deshmukh</div>
+            <div class="rsub">Software Engineer</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <div class="qm">“</div>
+        <p class="rtxt">100% vegetarian, pure hygiene kitchen, and delicious Dal Makhani. Highly recommend their 24/7 service. Fast, safe, secure, and always reliable!</p>
+        <div class="rautor">
+          <div class="av av3">V</div>
+          <div>
+            <div class="rname">Vikram Patel</div>
+            <div class="rsub">Regular Customer</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sticky Bottom Cart Bar -->
+  <div class="cart-bar" id="cartBar">
+    <div class="cart-info">
+      <span class="cart-count" id="cartCount">0 Items Selected</span>
+      <span class="cart-total" id="cartTotal">Total: ₹0 <del>₹0</del></span>
+      <span class="cart-discount" id="cartDiscount">10% OFF applied!</span>
+    </div>
+    <button class="cart-btn" id="openCheckoutBtn">
+      <span>Get It Now</span>
+      <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </button>
+  </div>
+
+  <!-- SPA WhatsApp Booking Modal -->
+  <div class="popup-overlay" id="checkoutPopup" role="dialog" aria-modal="true">
+    <div class="popup-box">
+      <div class="popup-head">
+        <div class="popup-close" id="popClose" role="button" tabindex="0">&#10005;</div>
+        <div class="popup-badge">🔱 Tirupati महादेव</div>
+        <h2>Confirm Your <span>Order</span></h2>
+        <p class="popup-sub">Verify items and enter delivery details to submit via WhatsApp instantly.</p>
+      </div>
+      <div class="popup-body">
+        
+        <!-- Live Order Summary -->
+        <div class="order-summary-box">
+          <div class="summary-title">Your Order Details</div>
+          <ul class="summary-list" id="summaryList">
+            <!-- items go here -->
+          </ul>
+        </div>
+        
+        <!-- Input Fields -->
+        <div class="popup-form">
+          <div class="input-grp">
+            <input type="text" id="custName" placeholder="Your Name" autocomplete="name" required/>
+            <svg viewBox="0 0 24 24"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg>
+          </div>
+          <div class="input-grp">
+            <input type="text" id="custAddress" placeholder="Delivery Address &amp; Landmark" autocomplete="street-address" required/>
+            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          </div>
+          <button class="btn-pop-wa" id="submitOrderBtn">
+            <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Book Order on WhatsApp Now
+          </button>
+        </div>
+        <p class="pop-priv">
+          <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+          Hot &amp; fresh delivery guaranteed 24/7.
+        </p>
+        <div class="pop-skip"><a id="popSkipBtn">Cancel &amp; Continue Shopping</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 <strong>Tirupati महादेव Restorant</strong>. All Rights Reserved. | Free Delivery 24/7 | <a href="https://wa.me/919999999999?text=Hello" target="_blank" rel="noopener">WhatsApp Support</a></p>
+  </footer>
+
+  <!-- Floating WA Widget -->
+  <div class="float-wa">
+    <div class="float-wa-tip">Order on WhatsApp - 10% OFF!</div>
+    <a href="https://wa.me/919999999999?text=Namaste%20Tirupati%20Mahadev%20Restorant!%20%F0%9F%99%8F%20I%20want%20to%20order%20delicious%20food." class="float-wa-btn" target="_blank" rel="noopener" id="floatWaWidget">
+      <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+  </div>
+
+  <script>
+    // Configuration
+    const WHATSAPP_PHONE = '919999999999';
+    
+    // SPA Menu Database
+    const MENU_DATA = {
+      starters: [
+        { id: 'st_1', name: 'महादेव Special Paneer Tikka', price: 260, icon: '🍢', desc: 'Soft paneer cubes marinated in rich Indian spices, grilled with bell peppers in a hot clay tandoor.' },
+        { id: 'st_2', name: 'Crispy Veg Harabhara Kabab', price: 180, icon: '🌿', desc: 'Hygienic blended spinach, green peas, and potato patties fried crispy, served with spicy mint chutney.' },
+        { id: 'st_3', name: 'Chili Paneer Dry', price: 220, icon: '🌶️', desc: 'Diced cottage cheese tossed with crisp bell peppers, spring onions, and garlic-soy glaze.' },
+        { id: 'st_4', name: 'Tandoori Mushroom Tikka', price: 210, icon: '🍄', desc: 'Fresh whole button mushrooms marinated in aromatic yogurt spices and charcoal grilled.' }
+      ],
+      mains: [
+        { id: 'mn_1', name: 'महादेव Shahi Paneer Butter Masala', price: 280, icon: '🍛', desc: 'Cottage cheese chunks cooked in rich, slow-simmered cream tomato and cashew butter gravy.' },
+        { id: 'mn_2', name: 'Slow-Cooked Dal Makhani', price: 240, icon: '🍲', desc: 'Black lentils slow cooked overnight on firewood, tempered with fresh cream and butter.' },
+        { id: 'mn_3', name: 'Kadhai Paneer Special', price: 270, icon: '🥘', desc: 'Paneer fingers cooked with freshly grounded spices, bell peppers, tomatoes, and dry red chili.' },
+        { id: 'mn_4', name: 'Mix Veg Jaipuri', price: 230, icon: '🥗', desc: 'Assorted seasonal vegetables cooked in a spicy, semi-dry Rajasthani red gravy, topped with papad.' }
+      ],
+      breads: [
+        { id: 'br_1', name: 'Butter Garlic Naan', price: 70, icon: '🫓', desc: 'Leavened clay-oven flatbread loaded with chopped fresh garlic and warm melted butter.' },
+        { id: 'br_2', name: 'Aromatic Kashmiri Veg Biryani', price: 260, icon: '🍚', desc: 'Fragrant basmati rice layered with premium spices, fresh garden vegetables, saffron, and dry fruits.' },
+        { id: 'br_3', name: 'Tandoori Roti Butter', price: 30, icon: '🫓', desc: 'Whole wheat round flatbread baked crisp in clay tandoor, glazed with butter.' },
+        { id: 'br_4', name: 'Laccha Paratha Pudina', price: 60, icon: '🫓', desc: 'Multi-layered crispy wheat flatbread flavored with crushed dry mint leaves.' }
+      ],
+      drinks: [
+        { id: 'dr_1', name: 'महादेव Divine Saffron Lassi', price: 110, icon: '🥤', desc: 'Creamy sweet yogurt blended with authentic Kashmiri saffron, topped with sliced almonds.' },
+        { id: 'dr_2', name: 'Fresh Spiced Masala Chaas', price: 60, icon: '🥛', desc: 'Chilled refreshing buttermilk seasoned with roasted cumin, rock salt, mint, and fresh coriander.' },
+        { id: 'dr_3', name: 'Special Kesar Thandai', price: 120, icon: '🍹', desc: 'Nutritious milk drink prepared with almonds, fennel seeds, watermelon seeds, cardamom, and saffron.' },
+        { id: 'dr_4', name: 'Gulab Jamun (2 Pcs)', price: 80, icon: '🧆', desc: 'Soft golden milk solid dumplings fried and soaked in thick cardamom sugar syrup.' }
+      ]
+    };
+
+    // SPA State
+    let cart = {};
+
+    // DOM Elements
+    const checkoutPopup = document.getElementById('checkoutPopup');
+    const popClose = document.getElementById('popClose');
+    const popSkipBtn = document.getElementById('popSkipBtn');
+    const openCheckoutBtn = document.getElementById('openCheckoutBtn');
+    const submitOrderBtn = document.getElementById('submitOrderBtn');
+    const custNameInput = document.getElementById('custName');
+    const custAddressInput = document.getElementById('custAddress');
+    const cartBar = document.getElementById('cartBar');
+    const cartCount = document.getElementById('cartCount');
+    const cartTotal = document.getElementById('cartTotal');
+    const summaryList = document.getElementById('summaryList');
+
+    // Initialize SPA Food Menu tabs
+    document.querySelectorAll('.tab-btn').forEach(button => {
+      button.addEventListener('click', () => {
+        // Remove active class
+        document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+        document.querySelectorAll('.menu-grid').forEach(grid => grid.classList.remove('active'));
+        
+        // Add active class to current tab
+        button.classList.add('active');
+        const targetGrid = document.getElementById(`tab-${button.dataset.tab}`);
+        if(targetGrid) targetGrid.classList.add('active');
+      });
+    });
+
+    // Render Menu Items dynamically
+    function renderMenu() {
+      for (const category in MENU_DATA) {
+        const grid = document.getElementById(`tab-${category}`);
+        if (!grid) continue;
+        grid.innerHTML = '';
+        
+        MENU_DATA[category].forEach(item => {
+          const inCartQty = cart[item.id] ? cart[item.id].qty : 0;
+          const cardHtml = `
+            <div class="menu-card" id="card-${item.id}">
+              <div class="mc-head">
+                <div class="mc-icon">${item.icon}</div>
+                <div class="mc-price">₹${item.price}</div>
+              </div>
+              <h3>${item.name}</h3>
+              <p>${item.desc}</p>
+              <div class="mc-actions">
+                <button class="btn-add-cart" id="add-btn-${item.id}" onclick="addToCart('${item.id}', '${category}')" style="display: ${inCartQty > 0 ? 'none' : 'inline-flex'};">
+                  <svg viewBox="0 0 24 24"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2zm-8.9-5h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.87 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.44C4.52 15.37 5.48 17 7 17h12v-2H7l1.1-2z"/></svg>
+                  Add To Cart
+                </button>
+                <div class="quantity-control ${inCartQty > 0 ? 'active' : ''}" id="qty-ctrl-${item.id}">
+                  <button class="q-btn" onclick="updateQty('${item.id}', -1, '${category}')">-</button>
+                  <span class="q-val" id="qty-val-${item.id}">${inCartQty}</span>
+                  <button class="q-btn" onclick="updateQty('${item.id}', 1, '${category}')">+</button>
+                </div>
+              </div>
+            </div>
+          `;
+          grid.innerHTML += cardHtml;
+        });
+      }
+    }
+
+    // Add Item to SPA Cart
+    window.addToCart = function(itemId, category) {
+      const item = MENU_DATA[category].find(i => i.id === itemId);
+      if (!item) return;
+
+      cart[itemId] = {
+        name: item.name,
+        price: item.price,
+        qty: 1
+      };
+      
+      // Update UI controls
+      document.getElementById(`add-btn-${itemId}`).style.display = 'none';
+      const qtyCtrl = document.getElementById(`qty-ctrl-${itemId}`);
+      qtyCtrl.classList.add('active');
+      document.getElementById(`qty-val-${itemId}`).textContent = 1;
+      
+      updateCartUI();
+    };
+
+    // Update Quantity
+    window.updateQty = function(itemId, delta, category) {
+      if (!cart[itemId]) return;
+
+      cart[itemId].qty += delta;
+
+      if (cart[itemId].qty <= 0) {
+        delete cart[itemId];
+        document.getElementById(`add-btn-${itemId}`).style.display = 'inline-flex';
+        document.getElementById(`qty-ctrl-${itemId}`).classList.remove('active');
+      } else {
+        document.getElementById(`qty-val-${itemId}`).textContent = cart[itemId].qty;
+      }
+
+      updateCartUI();
+    };
+
+    // Update Cart Bottom Drawer UI
+    function updateCartUI() {
+      let totalQty = 0;
+      let rawTotal = 0;
+      
+      for (const id in cart) {
+        totalQty += cart[id].qty;
+        rawTotal += cart[id].price * cart[id].qty;
+      }
+
+      const discountedTotal = Math.round(rawTotal * 0.9); // Apply instant 10% OFF from महादेव
+
+      if (totalQty > 0) {
+        cartCount.textContent = `${totalQty} Item${totalQty > 1 ? 's' : ''} Selected`;
+        cartTotal.innerHTML = `₹${discountedTotal} <del>₹${rawTotal}</del>`;
+        cartBar.classList.add('active');
+      } else {
+        cartBar.classList.remove('active');
+      }
+    }
+
+    // Modal Interaction
+    function openCheckoutModal() {
+      summaryList.innerHTML = '';
+      let rawTotal = 0;
+      
+      for (const id in cart) {
+        const item = cart[id];
+        const lineTotal = item.price * item.qty;
+        rawTotal += lineTotal;
+        summaryList.innerHTML += `
+          <li class="summary-item">
+            <span>${item.name} x ${item.qty}</span>
+            <span>₹${lineTotal}</span>
+          </li>
+        `;
+      }
+      
+      const discountedTotal = Math.round(rawTotal * 0.9);
+      const discountAmount = rawTotal - discountedTotal;
+      
+      summaryList.innerHTML += `
+        <li class="summary-discount">
+          <span>🔱 महादेव 10% OFF</span>
+          <span>-₹${discountAmount}</span>
+        </li>
+        <li class="summary-item summary-totals">
+          <span>Net Amount (To Pay)</span>
+          <span>₹${discountedTotal}</span>
+        </li>
+      `;
+
+      checkoutPopup.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeCheckoutModal() {
+      checkoutPopup.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    // Submit Order to WhatsApp
+    function submitOrder() {
+      const name = custNameInput.value.trim();
+      const address = custAddressInput.value.trim();
+
+      if (!name || !address) {
+        alert('Please enter your name and delivery address to claim the 10% discount.');
+        return;
+      }
+
+      let orderText = `Namaste Tirupati महादेव Restorant! 🔱\n`;
+      orderText += `I would like to book the following food order:\n\n`;
+      
+      let rawTotal = 0;
+      for (const id in cart) {
+        const item = cart[id];
+        const lineTotal = item.price * item.qty;
+        rawTotal += lineTotal;
+        orderText += `- *${item.name}* x ${item.qty} (₹${lineTotal})\n`;
+      }
+
+      const netTotal = Math.round(rawTotal * 0.9);
+      const discount = rawTotal - netTotal;
+
+      orderText += `\n*Subtotal:* ₹${rawTotal}\n`;
+      orderText += `*महादेव Promo (10% OFF):* -₹${discount}\n`;
+      orderText += `*Net Payable Amount:* ₹${netTotal}\n\n`;
+      
+      orderText += `*Delivery Details:*\n`;
+      orderText += `- *Name:* ${name}\n`;
+      orderText += `- *Address:* ${address}\n\n`;
+      orderText += `Please deliver hot and fresh. Fast, safe, and secure 24/7 delivery!`;
+
+      const waUrl = `https://api.whatsapp.com/send?phone=${WHATSAPP_PHONE}&text=${encodeURIComponent(orderText)}`;
+      window.open(waUrl, '_blank', 'noopener');
+      
+      // Clear cart & close popup
+      cart = {};
+      renderMenu();
+      updateCartUI();
+      closeCheckoutModal();
+    }
+
+    // Event Listeners
+    openCheckoutBtn.addEventListener('click', openCheckoutModal);
+    popClose.addEventListener('click', closeCheckoutModal);
+    popSkipBtn.addEventListener('click', closeCheckoutModal);
+    submitOrderBtn.addEventListener('click', submitOrder);
+    
+    // Smooth scrolling from mobile-hero button to menu
+    document.getElementById('mob-cta-trigger').addEventListener('click', (e) => {
+      e.preventDefault();
+      const menuSec = document.getElementById('menu');
+      if (menuSec) menuSec.scrollIntoView({ behavior: 'smooth' });
+    });
+
+    // Close modal on click outside box or escape key
+    checkoutPopup.addEventListener('click', (e) => {
+      if (e.target === checkoutPopup) closeCheckoutModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && checkoutPopup.classList.contains('active')) closeCheckoutModal();
+    });
+
+    // Page Load Setup
+    renderMenu();
+
+  </script>
+</body>
+</html>
